@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My project-5</title>
+	<link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+	
+</head>
+<body>
+
+	<header>
+		<nav class="navbar navbar-expand-lg navbar-light py-3 bg-white shadow fixed-top">
+		<div class="container">
+			<a href="#" class="navbar-brand fw-bold"><b>Live Kitchen</b></a>
+			<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navs">
+				<span class="text text-dark"></span>
+				<span class="navbar-toggler-icon dark"></span>
+			</button>
+			<div id="navs" class="collapse navbar-collapse">
+				<ul class="navbar-nav ms-auto">
+					<li class="nav-item ms-0 ms-lg-3">
+						<a href="#home">Home</a>
+					</li>
+					<li class="nav-item ms-0 ms-lg-3">
+						<a href="#shop">Shop</a>
+					</li>
+					<div class="dropdown">
+					  	<a class="dropdown-toggle" href="#" id="nav" data-bs-toggle="dropdown"  style="font-weight: bold; color: #000; text-decoration: none; margin-right: 20px;">
+					    Pages
+					  	</a>
+
+					  	<ul class="dropdown-menu" aria-labelledby="nav">
+					    	<li><a class="dropdown-item" href="#">Pages-1</a></li>
+					    	<li><a class="dropdown-item" href="#">Pages-2</a></li>
+					    	<li><a class="dropdown-item" href="#">Pages-3</a></li>
+					  	</ul>
+					</div>
+					<div class="dropdown">
+					  	<a class="dropdown-toggle" href="#" id="nav-2" data-bs-toggle="dropdown"  style="font-weight: bold; color: #000; text-decoration: none; ">
+					    Dining
+					  	</a>
+
+					  	<ul class="dropdown-menu" aria-labelledby="nav-2">
+					    	<li><a class="dropdown-item" href="#">Dining-1</a></li>
+					    	<li><a class="dropdown-item" href="#">Dining-2</a></li>
+					    	<li><a class="dropdown-item" href="#">Dining-3</a></li>
+					  	</ul>
+					</div>
+					<li class="nav-item ms-0 ms-lg-3">
+						<a href="#Gallery">Gallery</a>
+					</li>
+					<li class="nav-item ms-0 ms-lg-3">
+						<a href="#Blog">Blog</a>
+					</li>
+					<li class="nav-item ms-0 ms-lg-3">
+						<a href="#Events">Events</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		</nav>
+	</header>
+
+	<!-- header-section-end -->
+
+	<section class="home" id="home">
+		<img src="assets/img/bg.jpg" style="height: 100vh;" alt="" class="w-100">
+		<div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+			<h2 class="first section-title text-white text-uppercase" style="font-size: 50px;"><b><span style="color: #FF0000;">American</span><br>Burger</b></h2>
+			<img src="assets/img/slider-01.png" style="height: 50vh;" alt="">
+			<h2 class="last section-title text-white text-uppercase" style="font-size: 50px;"><b><span style="color: #CD853F;">Indian</span><br>Food</b></h2>
+		</div>
+	</section>
+
+	<!-- home-end -->
+
+	<section class="shop ">
+		<div class="container ">
+			<div class="row shadow">
+				<div class="col-lg-4 col-12 reservation">
+					<h2 class="text-white mt-4 ms-3"><b>Take A <br><span>Reservation</span></b></h2>
+					<form>
+        				<div class="py-2 px-3">
+        					<input type="text" class="text-white bg-black form-control" placeholder="Name">
+        				</div>
+        				<div class="py-2 px-3">
+        					<input type="email" class="text-white bg-black form-control" placeholder="Email">
+        				</div>
+        				<div class="py-2 px-3">
+        					<input type="number" class="text-white bg-black form-control" placeholder="Phone">
+        				</div>
+        				<div class="py-2 px-3">
+        					<input type="date" class="text-white bg-black form-control" placeholder="Date">
+        				</div>
+        				<div class="py-2 px-3">
+        					<input type="time" class="text-white bg-black form-control" placeholder="Time">
+        				</div>
+        				<div class="py-2 px-3">
+        					<textarea name="massage" rows="6" placeholder="massage"></textarea>
+        				</div>
+        				<div>
+        					<button type="button" class="mt-2 text-center"><b>BOOK A TABLE</b></button>
+        				</div>
+	        		</form>
+				</div>
+				<div class="col-lg-8 mt-5 ms-4 Chef">
+					<h2><b>Mark Jahid</b></h2>
+					<h6 class="mt-3"><b>Head Chef</b></h6>
+					<p class="text-left mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim aliquid vero repellendus perspiciatis. Amet sit odio, deleniti tenetur, ipsum eaquesequi ex repellendus incidunt doloremque <br> Lorem ipsum dolor sit amet, consectetur, adipisicing elit. Eaque, velit, iusto. Porro, sequi ullam blanditiis?</p>
+					<img src="assets/img/sign.avif" class="mt-3" alt="">
+					<div>
+						<button class="btn mt-5 rounded-pill"><b>More</b></button>
+					</div>
+					<div class="men">
+						<img src="assets/img/chef-11.png" class="d-flex img-flued" alt="">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+	
+
+
+
+
+
+	<script src="assets/js/bootstrap.bundle.min.js"></script>
+	<script src="assets/js/main.js"></script>
+
+
+
+</body>
+</html>

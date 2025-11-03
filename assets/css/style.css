@@ -1,0 +1,86 @@
+.navbar ul li a{
+	font-weight: bold;
+	color: #000;
+	text-decoration: none;
+	margin-right: 20px;
+}
+.home .carousel-caption {
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.9);
+	z-index: 1;
+}
+.home .carousel-caption .first {
+	text-align: left;
+	position: absolute;
+	top: 32%;
+	left: 32%;
+	transform: translate(-50%,-50%);
+}
+.home .carousel-caption .last {
+	text-align: left;
+	position: absolute;
+	top: 68%;
+	left: 60%;
+	transform: translate(-50%,-50%);
+}
+.shop {
+	height: 75vh;
+	box-shadow: 5%;
+}
+.shop .reservation {
+	height: 78vh;
+	width: 30%;
+	margin-top: -4%;
+	color: #fff;
+	background: #000;
+	z-index: 2;
+}
+/*.shop .reservation input {
+	border-radius: none;
+	color: #fff;
+	background-color: #2F4F4F;
+}*/
+.shop .reservation span {
+	color: #CD853F;
+}
+.shop .reservation textarea {
+	background: #000;
+	color: #fff;
+	width: 100%;
+	height: 95px;
+}
+.shop .reservation button {
+	color: #fff;
+	background: #CD853F;
+	border: none;
+	height: 40px;
+	width: 91%;
+	margin-left: 5%;
+}
+.Chef {
+	padding: 0 90px;
+}
+.Chef img {
+	height: 5rem;
+}
+.Chef p {
+	color: #808080;
+	width: 31%;
+	font-size: 11px;
+}
+.Chef button {
+	color: #fff;
+	background: #CD853F;
+	width: 14%;
+	height: 40px;
+}
+.men img {
+	height: 50vh;
+	position: absolute;
+	top: 146%;
+	left: 65%;
+	transform: translate(-50%,-50%);
+}
